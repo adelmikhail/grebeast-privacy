@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy — GRE Beast</title>
+<meta name="description" content="Privacy policy for the GRE Beast vocabulary practice app (iOS and Android).">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #555;
+    --rule: #e5e5e5;
+    --accent: #1f6feb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1014;
+      --fg: #e6e6e6;
+      --muted: #a1a1a1;
+      --rule: #2a2f37;
+      --accent: #79b8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    font-size: 17px;
+    padding: 32px 20px 64px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; border-bottom: 1px solid var(--rule); padding-bottom: 4px; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  p, ul { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--rule);
+    color: var(--fg);
+    margin-right: 6px;
+    vertical-align: 2px;
+  }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — GRE Beast</h1>
+  <p class="meta">Last updated: 2026-05-20 · Applies to GRE Beast on iOS and Android</p>
+
+  <p>GRE Beast is a vocabulary practice app. This policy explains what data the app handles and what it doesn't. The same posture applies to both the iOS and Android versions; platform-specific notes are called out where relevant.</p>
+
+  <h2>What we collect</h2>
+  <p><strong>Nothing.</strong> GRE Beast does not collect, transmit, store, or share any personal data on a server. The app has no backend.</p>
+  <p>All study data &mdash; your vocabulary progress, streak, saved words, session history, settings, and notification preferences &mdash; is stored locally on your device:</p>
+  <ul>
+    <li><span class="tag">iOS</span>Apple's SwiftData framework. Data leaves the device only if you explicitly back up your iPhone, in which case Apple handles the encryption.</li>
+    <li><span class="tag">Android</span>AndroidX Room and Jetpack DataStore. Data leaves the device only if you enable Android's auto-backup to Google Drive, in which case Google handles the encryption.</li>
+  </ul>
+
+  <h2>In-app purchase</h2>
+  <p>GRE Beast offers a one-time <strong>GRE Beast Pro</strong> unlock. The purchase is processed entirely by the platform store &mdash; we never see your name, email, payment method, or any other personal information. The app stores only a local flag indicating that Pro is unlocked.</p>
+  <ul>
+    <li><span class="tag">iOS</span>Handled by Apple's StoreKit framework.</li>
+    <li><span class="tag">Android</span>Handled by the Google Play Billing Library.</li>
+  </ul>
+
+  <h2>Network access</h2>
+  <p>After installation, the app makes <strong>no network requests to our servers</strong> (we don't have any). The only network activity is:</p>
+  <ul>
+    <li>Platform-store communication for verifying your Pro entitlement (handled by Apple's StoreKit or Google's Play Billing Library, not by us).</li>
+    <li>Operating-system services such as notification scheduling.</li>
+    <li>Loading bundled resources from the app package (no network).</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p><span class="tag">Android</span>GRE Beast requests two runtime permissions, both optional:</p>
+  <ul>
+    <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) &mdash; only requested when you opt in to the daily practice reminder in Settings. Decline it and the rest of the app works normally.</li>
+    <li><strong>com.android.vending.BILLING</strong> &mdash; auto-granted; used by the Play Billing Library to process the optional Pro purchase. Carries no personal data.</li>
+  </ul>
+  <p>We do <strong>not</strong> request location, contacts, microphone, camera, storage, or any other sensitive permissions on either platform.</p>
+
+  <h2>Analytics, tracking, advertising</h2>
+  <p>None. GRE Beast contains no analytics SDKs, no advertising frameworks, no tracking pixels, no crash reporters, and no third-party SDKs of any kind beyond first-party platform libraries (Apple frameworks, AndroidX) and the platform billing library.</p>
+
+  <h2>Children</h2>
+  <p>GRE Beast targets users aged 13 and over and contains no objectionable content. We do not knowingly collect data from anyone, including children &mdash; see "What we collect" above (we collect nothing).</p>
+
+  <h2>EU users (GDPR / DSA)</h2>
+  <p>Because GRE Beast collects no personal data, GDPR's data-subject rights (access, deletion, portability, etc.) are inherently satisfied &mdash; there is no data to access, delete, or port.</p>
+  <p>For store transactions, the platform operator is the merchant of record and handles consumer-protection obligations including the right to withdraw within 14 days. Refund requests should be directed to:</p>
+  <ul>
+    <li><span class="tag">iOS</span><a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></li>
+    <li><span class="tag">Android</span><a href="https://support.google.com/googleplay/answer/2479637">support.google.com/googleplay/answer/2479637</a></li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the "Last updated" date at the top will change. Material changes will also be reflected in a new version of the app with notes in the store's "What's New" copy.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy, the app, or anything else: open an issue at <a href="https://github.com/adelmikhail/GREBeast/issues">github.com/adelmikhail/GREBeast/issues</a>.</p>
+
+  <footer>
+    &copy; Adel Mikhail. GRE Beast is an independent vocabulary practice app and is not affiliated with ETS or the GRE&reg; test.
+  </footer>
+</main>
+</body>
+</html>
